@@ -1,0 +1,53 @@
+<div align="center">
+
+# FreeShelf
+
+### Programmi utili, gratis per tutti.
+
+**[Apri lo scaffale →](https://freeshelf-it.github.io/)** &nbsp;·&nbsp; **[Sostieni il progetto](https://github.com/sponsors/Freeshelf-it)** &nbsp;·&nbsp; **[Suggerisci un programma](https://github.com/Freeshelf-it/freeshelf-it.github.io/issues/new?title=Idea%3A%20)**
+
+</div>
+
+Troppi strumenti utili costano un abbonamento al mese: il curriculum che si paga solo al momento di scaricarlo, il video con la filigrana, il PDF che si modifica "con Pro". **FreeShelf li rifà da zero e li regala**, in italiano, semplici e curati come un prodotto a pagamento.
+
+- **Gratis per sempre.** Niente versioni "pro", niente prove a tempo, niente filigrane.
+- **Codice aperto.** Licenza MIT: puoi leggere, controllare e modificare tutto.
+- **I tuoi dati restano tuoi.** I programmi girano nel tuo browser: i file non vengono caricati da nessuna parte.
+- **Onesti sui limiti.** Ogni programma dice chiaramente cosa non sa fare.
+- **Senza installare nulla.** Si aprono da un link, anche dal telefono.
+
+## Lo scaffale
+
+<table>
+<tr><td width="50%" valign="top"><a href="https://freeshelf-it.github.io/stima-forfettario/"><img src="https://freeshelf-it.github.io/stima-forfettario/anteprima.jpg" alt="Stima Forfettario" width="100%"></a><br><b><a href="https://freeshelf-it.github.io/stima-forfettario/">Stima Forfettario</a></b><br><sub>Quanto ti resta con la partita IVA forfettaria, con scadenze e fonti</sub></td><td width="50%" valign="top"><a href="https://freeshelf-it.github.io/taglia-e-verticalizza/"><img src="https://freeshelf-it.github.io/taglia-e-verticalizza/anteprima.jpg" alt="Taglia e Verticalizza" width="100%"></a><br><b><a href="https://freeshelf-it.github.io/taglia-e-verticalizza/">Taglia e Verticalizza</a></b><br><sub>Video verticali 9:16 con sottotitoli automatici, senza filigrana</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://freeshelf-it.github.io/leggimi/"><img src="https://freeshelf-it.github.io/leggimi/anteprima.jpg" alt="Leggimi" width="100%"></a><br><b><a href="https://freeshelf-it.github.io/leggimi/">Leggimi</a></b><br><sub>Legge ad alta voce testi, PDF ed ePub, anche offline</sub></td><td width="50%" valign="top"><a href="https://freeshelf-it.github.io/scanner-tascabile/"><img src="https://freeshelf-it.github.io/scanner-tascabile/anteprima.jpg" alt="Scanner Tascabile" width="100%"></a><br><b><a href="https://freeshelf-it.github.io/scanner-tascabile/">Scanner Tascabile</a></b><br><sub>Dalla foto di un foglio a un PDF dritto e ricercabile</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://freeshelf-it.github.io/via-lo-sfondo/"><img src="https://freeshelf-it.github.io/via-lo-sfondo/anteprima.jpg" alt="Via lo Sfondo" width="100%"></a><br><b><a href="https://freeshelf-it.github.io/via-lo-sfondo/">Via lo Sfondo</a></b><br><sub>Toglie lo sfondo dalle foto, senza caricarle online</sub></td><td width="50%" valign="top"><a href="https://freeshelf-it.github.io/converti-tutto/"><img src="https://freeshelf-it.github.io/converti-tutto/anteprima.jpg" alt="Converti Tutto" width="100%"></a><br><b><a href="https://freeshelf-it.github.io/converti-tutto/">Converti Tutto</a></b><br><sub>Foto, audio e video in un altro formato, in un attimo</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://freeshelf-it.github.io/conti-di-casa/"><img src="https://freeshelf-it.github.io/conti-di-casa/anteprima.jpg" alt="Conti di Casa" width="100%"></a><br><b><a href="https://freeshelf-it.github.io/conti-di-casa/">Conti di Casa</a></b><br><sub>Spese divise tra coinquilini, famiglia e amici</sub></td><td width="50%" valign="top"><a href="https://freeshelf-it.github.io/sottotitoli-facili/"><img src="https://freeshelf-it.github.io/sottotitoli-facili/anteprima.jpg" alt="Sottotitoli Facili" width="100%"></a><br><b><a href="https://freeshelf-it.github.io/sottotitoli-facili/">Sottotitoli Facili</a></b><br><sub>Trascrive audio e video e crea i sottotitoli</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://freeshelf-it.github.io/cassetta-pdf/"><img src="https://freeshelf-it.github.io/cassetta-pdf/anteprima.jpg" alt="Cassetta PDF" width="100%"></a><br><b><a href="https://freeshelf-it.github.io/cassetta-pdf/">Cassetta PDF</a></b><br><sub>Unisci, dividi, comprimi, firma e compila PDF</sub></td><td width="50%" valign="top"><a href="https://freeshelf-it.github.io/abbonamenti-in-chiaro/"><img src="https://freeshelf-it.github.io/abbonamenti-in-chiaro/anteprima.jpg" alt="Abbonamenti in Chiaro" width="100%"></a><br><b><a href="https://freeshelf-it.github.io/abbonamenti-in-chiaro/">Abbonamenti in Chiaro</a></b><br><sub>Quanto spendi davvero in abbonamenti, e i promemoria</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://freeshelf-it.github.io/cv-libero/"><img src="https://freeshelf-it.github.io/cv-libero/anteprima.jpg" alt="CV Libero" width="100%"></a><br><b><a href="https://freeshelf-it.github.io/cv-libero/">CV Libero</a></b><br><sub>Curriculum e lettera di presentazione, PDF senza filigrana</sub></td></tr>
+</table>
+
+<sub>Più un prototipo: il **[Rilevatore di video AI](https://github.com/Freeshelf-it/rilevatore-video-ai)**, un bot Telegram che stima se un video è generato da un'intelligenza artificiale.</sub>
+
+## In arrivo
+
+| Programma | Cosa farà |
+|---|---|
+| Fattura Facile | La fattura elettronica XML per i forfettari, da caricare gratis sul portale dell'Agenzia |
+| Fototessera | Foto per carta d'identità e passaporto nelle misure giuste, pronte da stampare |
+| Lettere Pronte | Disdette, recessi e reclami già scritti, da compilare |
+| Registra Schermo | Schermo, voce e webcam in MP4, senza filigrana |
+| Pulisci Audio | Via il rumore di fondo da vocali e registrazioni |
+| Traduci Documenti | Traduzioni nel browser, senza caricare i file |
+
+L'ordine può cambiare in base alle vostre richieste: **[suggerisci un programma](https://github.com/Freeshelf-it/freeshelf-it.github.io/issues/new?title=Idea%3A%20)**.
+
+## Come aiutare
+
+FreeShelf resterà gratis comunque. Se ti è stato utile e vuoi che cresca più in fretta:
+
+- ⭐ **Fallo conoscere**: è il grazie più prezioso. Mandalo a chi sta pagando un abbonamento per una cosa sola.
+- 💛 **[Diventa sostenitore](https://github.com/sponsors/Freeshelf-it)**: anche un euro al mese compra tempo per il prossimo programma.
+- 🐞 **Segnala un problema** o un numero sbagliato nel repository del programma: lo correggiamo.
+
+<div align="center"><sub>Fatto in Italia da <a href="https://github.com/dhavemorax-maker">Dhave</a> · Codice MIT · Nessuna pubblicità, nessun tracciamento</sub></div>
