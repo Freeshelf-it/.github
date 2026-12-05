@@ -50,4 +50,10 @@ FreeShelf resterà gratis comunque. Se ti è stato utile e vuoi che cresca più 
 - 💛 **[Diventa sostenitore](https://github.com/sponsors/Freeshelf-it)**: anche un euro al mese compra tempo per il prossimo programma.
 - 🐞 **Segnala un problema** o un numero sbagliato nel repository del programma: lo correggiamo.
 
+## Sostenitori
+
+**🌟 Mecenati** — ancora nessuno: il primo posto è libero.
+
+**💛 Sostenitori** — ancora nessuno. [Potresti essere il primo](https://github.com/sponsors/Freeshelf-it)!
+
 <div align="center"><sub>Fatto in Italia da <a href="https://github.com/dhavemorax-maker">Dhave</a> · Codice MIT · Nessuna pubblicità, nessun tracciamento</sub></div>
