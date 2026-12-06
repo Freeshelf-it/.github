@@ -47,7 +47,7 @@ L'ordine può cambiare in base alle vostre richieste: **[suggerisci un programma
 
 FreeShelf resterà gratis comunque. Se ti è stato utile e vuoi che cresca più in fretta:
 
-- ⭐ **Fallo conoscere**: è il grazie più prezioso. Mandalo a chi sta pagando un abbonamento per una cosa sola.
+- ⭐ **Fallo conoscere**: è il grazie più prezioso. Mandalo a chi sta pagando un abbonamento per una cosa sola, e seguici su [Instagram](https://www.instagram.com/freeshelf__/) e [TikTok](https://www.tiktok.com/@freeshelf_).
 - 💛 **[Diventa sostenitore](https://github.com/sponsors/Freeshelf-it)**: anche un euro al mese compra tempo per il prossimo programma.
 - 🐞 **Segnala un problema** o un numero sbagliato nel repository del programma: lo correggiamo.
 
